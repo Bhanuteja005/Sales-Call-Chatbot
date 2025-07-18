@@ -19,6 +19,23 @@
   }
 }
 
+/* Responsive Base Styles */
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 390px) {
+  html {
+    font-size: 12px;
+  }
+}
+
 /* Advanced UI Animations */
 @keyframes float {
   0%, 100% { 
@@ -270,6 +287,64 @@ body {
   border: 2px solid rgba(255, 255, 255, 0.2);
 }
 
+/* Responsive Utilities */
+.responsive-text {
+  font-size: clamp(0.875rem, 2.5vw, 1rem);
+}
+
+.responsive-title {
+  font-size: clamp(1.5rem, 5vw, 3rem);
+}
+
+.responsive-container {
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+/* Mobile-first responsive breakpoints */
+@media (max-width: 640px) {
+  .mobile-padding {
+    padding: 0.75rem;
+  }
+  
+  .mobile-text {
+    font-size: 0.875rem;
+  }
+  
+  .mobile-hide {
+    display: none;
+  }
+}
+
+@media (max-width: 390px) {
+  .mobile-sm-padding {
+    padding: 0.5rem;
+  }
+  
+  .mobile-sm-text {
+    font-size: 0.75rem;
+  }
+}
+
+/* Touch-friendly sizing */
+@media (hover: none) and (pointer: coarse) {
+  button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  input {
+    min-height: 44px;
+  }
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(to bottom, #0891b2, #2563eb);
 }

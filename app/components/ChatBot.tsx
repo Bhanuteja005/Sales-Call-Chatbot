@@ -124,82 +124,82 @@ const ChatBot = () => {
     return (
       <div className="min-h-screen bg-gradient-to-br from-white via-blue-50 to-slate-50 relative overflow-hidden">
         {/* Main Content */}
-        <div className="relative z-10 flex items-center justify-center min-h-screen p-6">
+        <div className="relative z-10 flex items-center justify-center min-h-screen p-3 sm:p-6">
           <div className="w-full max-w-4xl">
             {/* Hero Section */}
             <div 
-              className="bg-white/80 backdrop-blur-xl rounded-3xl p-8 md:p-12 shadow-2xl border border-blue-200/50"
+              className="bg-white/80 backdrop-blur-xl rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 lg:p-12 shadow-2xl border border-blue-200/50"
               style={{
                 transform: `perspective(1000px) rotateX(${(mousePosition.y - 50) * 0.05}deg) rotateY(${(mousePosition.x - 50) * 0.05}deg)`,
                 transition: 'transform 0.3s ease-out'
               }}
             >
               {/* Header */}
-              <div className="text-center mb-12">
-                <div className="flex items-center justify-center mb-6">
+              <div className="text-center mb-8 sm:mb-12">
+                <div className="flex items-center justify-center mb-4 sm:mb-6">
                   <div className="relative">
-                    <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-4 rounded-full shadow-lg animate-pulse">
-                      <MessageCircle className="h-10 w-10 text-white" />
+                    <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 sm:p-4 rounded-full shadow-lg animate-pulse">
+                      <MessageCircle className="h-8 w-8 sm:h-10 sm:w-10 text-white" />
                     </div>
                     <div className="absolute -top-2 -right-2 animate-bounce">
-                      <Sparkles className="h-6 w-6 text-blue-500" />
+                      <Sparkles className="h-5 w-5 sm:h-6 sm:w-6 text-blue-500" />
                     </div>
                   </div>
                 </div>
-                <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-4 bg-gradient-to-r from-blue-600 via-blue-500 to-blue-700 bg-clip-text text-transparent">
+                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 bg-gradient-to-r from-blue-600 via-blue-500 to-blue-700 bg-clip-text text-transparent">
                   LeadMate CRM
                 </h1>
-                <p className="text-xl md:text-2xl text-gray-600 mb-8 font-light">
+                <p className="text-lg sm:text-xl md:text-2xl text-gray-600 mb-6 sm:mb-8 font-light px-4 sm:px-0">
                   Your AI-Powered Sales Revolution
                 </p>
-                <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-blue-600 mx-auto rounded-full"></div>
+                <div className="w-16 sm:w-24 h-1 bg-gradient-to-r from-blue-500 to-blue-600 mx-auto rounded-full"></div>
               </div>
 
               {/* Features Grid */}
-              <div className="grid md:grid-cols-3 gap-8 mb-12">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8 mb-8 sm:mb-12">
                 <div className="group relative">
-                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 backdrop-blur-sm rounded-xl p-6 border border-blue-200/50">
+                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 backdrop-blur-sm rounded-xl p-4 sm:p-6 border border-blue-200/50">
                     <div className="relative z-10 text-center">
-                      <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 rounded-full mx-auto mb-4 w-fit shadow-lg">
-                        <TrendingUp className="h-8 w-8 text-white" />
+                      <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 sm:p-3 rounded-full mx-auto mb-3 sm:mb-4 w-fit shadow-lg">
+                        <TrendingUp className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
                       </div>
-                      <h3 className="font-bold text-gray-900 text-xl mb-2">35% ROI Boost</h3>
-                      <p className="text-gray-600 text-sm">Average revenue increase</p>
-                      <div className="mt-4 flex items-center justify-center text-blue-600">
-                        <Star className="h-4 w-4 mr-1 fill-current" />
-                        <span className="text-sm">Proven Results</span>
+                      <h3 className="font-bold text-gray-900 text-lg sm:text-xl mb-2">35% ROI Boost</h3>
+                      <p className="text-gray-600 text-xs sm:text-sm">Average revenue increase</p>
+                      <div className="mt-3 sm:mt-4 flex items-center justify-center text-blue-600">
+                        <Star className="h-3 w-3 sm:h-4 sm:w-4 mr-1 fill-current" />
+                        <span className="text-xs sm:text-sm">Proven Results</span>
                       </div>
                     </div>
                   </div>
                 </div>
                 
                 <div className="group relative">
-                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 backdrop-blur-sm rounded-xl p-6 border border-blue-200/50">
+                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 backdrop-blur-sm rounded-xl p-4 sm:p-6 border border-blue-200/50">
                     <div className="relative z-10 text-center">
-                      <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 rounded-full mx-auto mb-4 w-fit shadow-lg">
-                        <Users className="h-8 w-8 text-white" />
+                      <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 sm:p-3 rounded-full mx-auto mb-3 sm:mb-4 w-fit shadow-lg">
+                        <Users className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
                       </div>
-                      <h3 className="font-bold text-gray-900 text-xl mb-2">10,000+ Clients</h3>
-                      <p className="text-gray-600 text-sm">Worldwide trust</p>
-                      <div className="mt-4 flex items-center justify-center text-blue-600">
-                        <Star className="h-4 w-4 mr-1 fill-current" />
-                        <span className="text-sm">Global Reach</span>
+                      <h3 className="font-bold text-gray-900 text-lg sm:text-xl mb-2">10,000+ Clients</h3>
+                      <p className="text-gray-600 text-xs sm:text-sm">Worldwide trust</p>
+                      <div className="mt-3 sm:mt-4 flex items-center justify-center text-blue-600">
+                        <Star className="h-3 w-3 sm:h-4 sm:w-4 mr-1 fill-current" />
+                        <span className="text-xs sm:text-sm">Global Reach</span>
                       </div>
                     </div>
                   </div>
                 </div>
                 
-                <div className="group relative">
-                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 backdrop-blur-sm rounded-xl p-6 border border-blue-200/50">
+                <div className="group relative sm:col-span-2 md:col-span-1">
+                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 backdrop-blur-sm rounded-xl p-4 sm:p-6 border border-blue-200/50">
                     <div className="relative z-10 text-center">
-                      <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 rounded-full mx-auto mb-4 w-fit shadow-lg">
-                        <BarChart3 className="h-8 w-8 text-white" />
+                      <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 sm:p-3 rounded-full mx-auto mb-3 sm:mb-4 w-fit shadow-lg">
+                        <BarChart3 className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
                       </div>
-                      <h3 className="font-bold text-gray-900 text-xl mb-2">Real-time Analytics</h3>
-                      <p className="text-gray-600 text-sm">Instant insights</p>
-                      <div className="mt-4 flex items-center justify-center text-blue-600">
-                        <Star className="h-4 w-4 mr-1 fill-current" />
-                        <span className="text-sm">Live Data</span>
+                      <h3 className="font-bold text-gray-900 text-lg sm:text-xl mb-2">Real-time Analytics</h3>
+                      <p className="text-gray-600 text-xs sm:text-sm">Instant insights</p>
+                      <div className="mt-3 sm:mt-4 flex items-center justify-center text-blue-600">
+                        <Star className="h-3 w-3 sm:h-4 sm:w-4 mr-1 fill-current" />
+                        <span className="text-xs sm:text-sm">Live Data</span>
                       </div>
                     </div>
                   </div>
@@ -208,18 +208,18 @@ const ChatBot = () => {
 
               {/* CTA Section */}
               <div className="text-center">
-                <p className="text-gray-600 text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
+                <p className="text-gray-600 text-base sm:text-lg mb-6 sm:mb-8 max-w-2xl mx-auto leading-relaxed px-4 sm:px-0">
                   Experience the future of sales with Sarah, our AI-powered consultant who transforms every conversation into opportunity.
                 </p>
                 <button
                   onClick={startConversation}
-                  className="group relative inline-flex items-center gap-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white px-10 py-4 rounded-full font-semibold text-lg shadow-2xl"
+                  className="group relative inline-flex items-center gap-2 sm:gap-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white px-6 sm:px-8 lg:px-10 py-3 sm:py-4 rounded-full font-semibold text-base sm:text-lg shadow-2xl"
                 >
                   <span className="relative z-10">Start Your Journey</span>
-                  <ArrowRight className="h-5 w-5" />
+                  <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5" />
                   <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full blur-lg opacity-50"></div>
                 </button>
-                <p className="text-gray-500 text-sm mt-4">
+                <p className="text-gray-500 text-xs sm:text-sm mt-3 sm:mt-4 px-4 sm:px-0">
                   ✨ No commitment required • AI-powered insights • Instant results
                 </p>
               </div>
@@ -266,9 +266,9 @@ const ChatBot = () => {
       </div>
 
       {/* Main Chat Container */}
-      <div className="relative z-10 flex items-center justify-center min-h-screen p-6">
+      <div className="relative z-10 flex items-center justify-center min-h-screen p-3 sm:p-4 md:p-6">
         <div 
-          className="bg-white/90 backdrop-blur-xl rounded-3xl shadow-2xl max-w-4xl w-full h-[80vh] flex flex-col border border-blue-200/50 overflow-hidden"
+          className="bg-white/90 backdrop-blur-xl rounded-2xl sm:rounded-3xl shadow-2xl max-w-4xl w-full h-[85vh] sm:h-[80vh] flex flex-col border border-blue-200/50 overflow-hidden"
           style={{
             transform: `perspective(1000px) rotateX(${(mousePosition.y - 50) * 0.02}deg) rotateY(${(mousePosition.x - 50) * 0.02}deg)`,
             transition: 'transform 0.3s ease-out'
@@ -276,26 +276,26 @@ const ChatBot = () => {
         >
           
           {/* Header */}
-          <div className="relative bg-gradient-to-r from-blue-500 via-blue-600 to-blue-500 text-white p-6 rounded-t-3xl">
+          <div className="relative bg-gradient-to-r from-blue-500 via-blue-600 to-blue-500 text-white p-3 sm:p-4 md:p-6 rounded-t-2xl sm:rounded-t-3xl">
             <div className="absolute inset-0 bg-gradient-to-r from-blue-400/20 to-blue-500/20 animate-pulse"></div>
-            <div className="relative z-10 flex items-center gap-4">
+            <div className="relative z-10 flex items-center gap-2 sm:gap-3 md:gap-4">
               <div className="relative">
-                <div className="bg-white/20 p-3 rounded-full backdrop-blur-sm shadow-lg">
-                  <Bot className="h-8 w-8" />
+                <div className="bg-white/20 p-2 sm:p-3 rounded-full backdrop-blur-sm shadow-lg">
+                  <Bot className="h-6 w-6 sm:h-8 sm:w-8" />
                 </div>
-                <div className="absolute -top-1 -right-1 w-4 h-4 bg-green-400 rounded-full animate-pulse border-2 border-white"></div>
+                <div className="absolute -top-1 -right-1 w-3 h-3 sm:w-4 sm:h-4 bg-green-400 rounded-full animate-pulse border-2 border-white"></div>
               </div>
               <div className="flex-1">
-                <h2 className="text-2xl font-bold mb-1">
+                <h2 className="text-lg sm:text-xl md:text-2xl font-bold mb-1">
                   Conversation with Sarah
                 </h2>
-                <p className="text-blue-100 flex items-center gap-2">
+                <p className="text-blue-100 flex items-center gap-2 text-sm sm:text-base">
                   <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
                   AI Sales Expert • LeadMate CRM
                 </p>
               </div>
               <div className="text-right">
-                <div className="text-sm text-blue-200">
+                <div className="text-xs sm:text-sm text-blue-200">
                   {isLoading ? 'Sarah is typing...' : 'Online'}
                 </div>
               </div>
@@ -303,46 +303,46 @@ const ChatBot = () => {
           </div>
 
           {/* Messages Area */}
-          <div className="flex-1 overflow-y-auto p-6 space-y-6" style={{
+          <div className="flex-1 overflow-y-auto p-3 sm:p-4 md:p-6 space-y-4 sm:space-y-6" style={{
             background: 'linear-gradient(to bottom, rgba(249, 250, 251, 0.8), rgba(239, 246, 255, 0.5))',
             scrollbarWidth: 'thin',
             scrollbarColor: 'rgba(59, 130, 246, 0.3) transparent'
           }}>
             {messages.length === 0 && (
-              <div className="text-center py-12">
-                <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-4 rounded-full w-16 h-16 mx-auto mb-4 animate-pulse shadow-lg">
-                  <Bot className="h-8 w-8 text-white" />
+              <div className="text-center py-8 sm:py-12">
+                <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 sm:p-4 rounded-full w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-4 animate-pulse shadow-lg">
+                  <Bot className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
                 </div>
-                <p className="text-gray-600 text-lg">Sarah is preparing to chat with you...</p>
+                <p className="text-gray-600 text-base sm:text-lg">Sarah is preparing to chat with you...</p>
               </div>
             )}
             
             {messages.map((message, index) => (
               <div
                 key={message.id}
-                className={`flex items-start gap-4 ${message.role === 'user' ? 'justify-end' : 'justify-start'}`}
+                className={`flex items-start gap-2 sm:gap-3 md:gap-4 ${message.role === 'user' ? 'justify-end' : 'justify-start'}`}
                 style={{
                   animation: `slideIn 0.5s ease-out ${index * 0.1}s both`,
                 }}
               >
                 {message.role === 'assistant' && (
-                  <div className="relative">
-                    <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 rounded-full shadow-lg">
-                      <Bot className="h-6 w-6 text-white" />
+                  <div className="relative flex-shrink-0">
+                    <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 sm:p-3 rounded-full shadow-lg">
+                      <Bot className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6 text-white" />
                     </div>
-                    <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-green-400 rounded-full border-2 border-white animate-pulse"></div>
+                    <div className="absolute -bottom-1 -right-1 w-3 h-3 sm:w-4 sm:h-4 bg-green-400 rounded-full border-2 border-white animate-pulse"></div>
                   </div>
                 )}
                 
                 <div className={`flex-1 ${message.role === 'user' ? 'flex justify-end' : ''}`}>
                   <div
-                    className={`max-w-md px-6 py-4 rounded-2xl backdrop-blur-sm ${
+                    className={`max-w-xs sm:max-w-sm md:max-w-md px-4 sm:px-6 py-3 sm:py-4 rounded-2xl backdrop-blur-sm ${
                       message.role === 'user'
                         ? 'bg-gradient-to-r from-blue-500 to-blue-600 text-white shadow-lg ml-auto'
                         : 'bg-white/90 text-gray-800 border border-blue-200/50 shadow-lg'
                     }`}
                   >
-                    <p className="leading-relaxed">{message.content}</p>
+                    <p className="leading-relaxed text-sm sm:text-base">{message.content}</p>
                     <p className={`text-xs mt-2 ${message.role === 'user' ? 'text-blue-100' : 'text-gray-500'}`}>
                       {message.timestamp.toLocaleTimeString()}
                     </p>
@@ -350,8 +350,8 @@ const ChatBot = () => {
                 </div>
                 
                 {message.role === 'user' && (
-                  <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 rounded-full shadow-lg">
-                    <User className="h-6 w-6 text-white" />
+                  <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 sm:p-3 rounded-full shadow-lg flex-shrink-0">
+                    <User className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6 text-white" />
                   </div>
                 )}
               </div>
@@ -359,18 +359,18 @@ const ChatBot = () => {
             
             {/* Loading indicator */}
             {isLoading && (
-              <div className="flex items-start gap-4">
-                <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-3 rounded-full shadow-lg animate-pulse">
-                  <Bot className="h-6 w-6 text-white" />
+              <div className="flex items-start gap-2 sm:gap-3 md:gap-4">
+                <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 sm:p-3 rounded-full shadow-lg animate-pulse">
+                  <Bot className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6 text-white" />
                 </div>
-                <div className="bg-white/90 px-6 py-4 rounded-2xl shadow-lg backdrop-blur-sm border border-blue-200/50">
+                <div className="bg-white/90 px-4 sm:px-6 py-3 sm:py-4 rounded-2xl shadow-lg backdrop-blur-sm border border-blue-200/50">
                   <div className="flex items-center space-x-2">
                     <div className="flex space-x-1">
-                      <div className="w-3 h-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full animate-bounce"></div>
-                      <div className="w-3 h-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
-                      <div className="w-3 h-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full animate-bounce" style={{ animationDelay: '0.4s' }}></div>
+                      <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full animate-bounce"></div>
+                      <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
+                      <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full animate-bounce" style={{ animationDelay: '0.4s' }}></div>
                     </div>
-                    <span className="text-gray-600 text-sm ml-2">Sarah is thinking...</span>
+                    <span className="text-gray-600 text-xs sm:text-sm ml-2">Sarah is thinking...</span>
                   </div>
                 </div>
               </div>
@@ -379,8 +379,8 @@ const ChatBot = () => {
           </div>
 
           {/* Input Area */}
-          <div className="p-6 bg-gradient-to-r from-white/80 to-blue-50/80 backdrop-blur-sm border-t border-blue-200/50 rounded-b-3xl">
-            <form onSubmit={handleSubmit} className="flex gap-4">
+          <div className="p-3 sm:p-4 md:p-6 bg-gradient-to-r from-white/80 to-blue-50/80 backdrop-blur-sm border-t border-blue-200/50 rounded-b-2xl sm:rounded-b-3xl">
+            <form onSubmit={handleSubmit} className="flex gap-2 sm:gap-3 md:gap-4">
               <div className="flex-1 relative">
                 <input
                   type="text"
@@ -388,21 +388,21 @@ const ChatBot = () => {
                   onChange={(e) => setInput(e.target.value)}
                   onKeyPress={handleKeyPress}
                   placeholder="Type your message..."
-                  className="w-full px-6 py-4 bg-white/90 backdrop-blur-sm border border-blue-200/50 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent shadow-lg text-gray-800 placeholder-gray-500"
+                  className="w-full px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-white/90 backdrop-blur-sm border border-blue-200/50 rounded-xl sm:rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent shadow-lg text-gray-800 placeholder-gray-500 text-sm sm:text-base"
                   disabled={isLoading}
                 />
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-blue-400/10 to-blue-500/10 opacity-0 pointer-events-none"></div>
+                <div className="absolute inset-0 rounded-xl sm:rounded-2xl bg-gradient-to-r from-blue-400/10 to-blue-500/10 opacity-0 pointer-events-none"></div>
               </div>
               <button
                 type="submit"
                 disabled={isLoading || !input.trim()}
-                className="group relative px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-2xl disabled:opacity-50 disabled:cursor-not-allowed shadow-lg"
+                className="group relative px-4 sm:px-6 md:px-8 py-3 sm:py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl sm:rounded-2xl disabled:opacity-50 disabled:cursor-not-allowed shadow-lg flex-shrink-0"
               >
-                <span className="relative z-10 flex items-center gap-2">
-                  <Send className="h-5 w-5" />
-                  <span className="hidden sm:inline">Send</span>
+                <span className="relative z-10 flex items-center gap-1 sm:gap-2">
+                  <Send className="h-4 w-4 sm:h-5 sm:w-5" />
+                  <span className="hidden sm:inline text-sm sm:text-base">Send</span>
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-500 rounded-2xl blur-lg opacity-50"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-500 rounded-xl sm:rounded-2xl blur-lg opacity-50"></div>
               </button>
             </form>
           </div>
