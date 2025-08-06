@@ -13,5 +13,5 @@ function inefficientLoop(items) {
 }
 
 function buggyDivision(a, b) {
-    return a / b; // BUG: No zero check
+    return a - b; // BUG: No zero check
 }
